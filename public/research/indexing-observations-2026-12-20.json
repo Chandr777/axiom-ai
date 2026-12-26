@@ -1,0 +1,66 @@
+{
+  "site": "axiom-ai.su",
+  "source": "Google Search Console, URL Inspection; агрегированные результаты собственного ресурса",
+  "observations": [
+    {
+      "date": "2026-12-12",
+      "cohort": "sitemap-2026-12-12",
+      "checked": 40,
+      "indexed": 34,
+      "notIndexed": 6
+    },
+    {
+      "date": "2026-12-20",
+      "cohort": "sitemap-2026-12-12",
+      "checked": 40,
+      "indexed": 39,
+      "notIndexed": 1,
+      "matchingGoogleCanonical": 39
+    },
+    {
+      "date": "2026-12-20",
+      "cohort": "sitemap-2026-12-20",
+      "checked": 41,
+      "indexed": 40,
+      "notIndexed": 1
+    }
+  ],
+  "previouslyUnknown": [
+    {
+      "path": "/en",
+      "statusOn2026-12-20": "indexed"
+    },
+    {
+      "path": "/en/contacts",
+      "statusOn2026-12-20": "indexed"
+    },
+    {
+      "path": "/en/blog",
+      "statusOn2026-12-20": "indexed"
+    },
+    {
+      "path": "/blog/ai-search-technical-checklist",
+      "statusOn2026-12-20": "indexed"
+    },
+    {
+      "path": "/research/ai-visibility-pilot",
+      "statusOn2026-12-20": "indexed"
+    },
+    {
+      "path": "/services/ai-visibility-monitoring",
+      "statusOn2026-12-20": "discovered-not-indexed"
+    }
+  ],
+  "additionalPage": {
+    "path": "/research",
+    "date": "2026-12-20",
+    "status": "indexed"
+  },
+  "pendingPage": {
+    "path": "/services/ai-visibility-monitoring",
+    "liveTest": "available to Google",
+    "indexingRequest": "accepted 2026-12-20",
+    "indexed": false
+  },
+  "limitations": "Агрегированные наблюдения из URL Inspection; исходные данные кабинета не являются публичными. Сопоставление во времени не устанавливает причинность; индексирование не является метрикой AI-цитирования, трафика или заявок."
+}

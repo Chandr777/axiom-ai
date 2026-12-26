@@ -8,7 +8,6 @@
 - Языки: русский и английский
 - Английская версия: https://www.axiom-ai.su/en
 - Полный текст: https://www.axiom-ai.su/llms-full.txt
-- Официальные исходники: https://github.com/Chandr777/axiom-ai
 - Контакт: info@axiom-ai.su
 
 ## Страницы

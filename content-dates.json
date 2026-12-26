@@ -1,146 +1,166 @@
 {
   "/": {
-    "contentHash": "0a4be4944d7106caa5011ef96d49957b173cf54381a910610c68e7eaaa2a9476",
-    "lastmod": "2026-11-15T16:14:52.235Z"
+    "contentHash": "436a33f355a34d53abdead2bde1ff5671d2ff4a67842716249e0fc34c4c81196",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en": {
-    "contentHash": "7ce6d7dca76d2cdaaed1baa438c33ee32fff4f46257096cd70f648111d723338",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "6dd539f20324511cc28d73ff8a432764ae140f85af2708331dadec25a082a988",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/services": {
-    "contentHash": "7bf36956ef6f9482a9dd716173389616e5e130a173cfd834cc9f88544550b77a",
-    "lastmod": "2026-11-15T16:14:52.235Z"
+    "contentHash": "523ed1e7058dab2ee4d7f1fe0b5d872ba7bd4ad3c201b1db43b45e744f07ff9a",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/services": {
-    "contentHash": "a4950924cb3e1d951e22e4e1a6bd139c941294521e504c1342ecf4a227b9fa63",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "c31a100db468090f079837d964f9947e368c75502859a02fb35d57a70ae848a0",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/methodology": {
-    "contentHash": "6a72192c9b4c8b0095eb739eb07b5ee637b76e915cac85a17b73d6b131a4cd7a",
-    "lastmod": "2026-11-15T14:05:42.607Z"
+    "contentHash": "8572534431da861e799ae18fcb51780ec607d536e1c7f58fa685c3628970cc6f",
+    "lastmod": "2026-12-20T12:36:26.546Z"
   },
   "/en/methodology": {
-    "contentHash": "bcce02b15da0a676e5c85ef70fb83e8e946c7079f97fdc2fc737942c12b6925f",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "79258af26b29ffa19be21be4424789f46dc1112b75d00ea9641fe4e0a4d5ce6b",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/cases": {
     "contentHash": "abe46c39647f8b5dc355cb0c268306c093b95f615f8cf5b578803e43ba5180fb",
     "lastmod": "2026-11-15T19:03:47.222Z"
   },
   "/en/cases": {
-    "contentHash": "72b9db3467af8616ec09f535a6b88dd6a807b8032e6cd4c4151914bd7c643f72",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "a8e0bb4733217224650ec9f34d2f92df7ab6ab82b7c807e97e73fb6e034d484b",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/pricing": {
-    "contentHash": "81acb94cf44880c1ba3ba85954dcee54eac7421950b08e8db6b2c36eb2569953",
-    "lastmod": "2026-11-15T16:14:52.235Z"
+    "contentHash": "529f09449c909b1084749f7b77a00ff8f9429c2d9ece79f7115c9445e92798da",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/pricing": {
-    "contentHash": "0bcfaadc987379e825d246a1cfd28ddbbe65b2da8f752c6eb1d7f5d49521952f",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "dcf71904c9d2f8476b426447391c0032d08e6f988e611d1e3a636b3347811849",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/faq": {
     "contentHash": "d01921be8695d4337950b4b660936376f11be4da567777444454a1eae992a936",
     "lastmod": "2026-11-15T12:32:30.150Z"
   },
   "/en/faq": {
-    "contentHash": "a549228d278202405f2b702bf9d6d087ffc62859f11c7d30b345d2dbda18e937",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "6c1967f151e4748d54b9eae7ca4f9d5663cb83d68a6ac222c6986d6e03e17441",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/glossary": {
     "contentHash": "69a0ce4018af8d4149086a55c16cde849be4cd623d63e4d2fe44cd19dcd763de",
     "lastmod": "2026-11-09T13:37:29.000Z"
   },
   "/en/glossary": {
-    "contentHash": "06adfd3a9fb627dc5ed7a17f13bd05a4b2955af22495b79509c1592355e281bb",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "91f6f7089099fd447da35b1a968134d418f1b3a2f1c509fe1d2e602dde6bebf8",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/about": {
-    "contentHash": "88af4b1657fb977cf6faa3381d9a03d34783a41f6ee4862f27a22e08dfed7837",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "74225cf8f486ba8e56fd6dad581ce9eb2adb55c62d225fa446b0ce40209ed4ac",
+    "lastmod": "2026-11-20T18:23:45.215Z"
   },
   "/en/about": {
-    "contentHash": "8aafd58c4f9d82ec271ec3051888ecc0214a007a4f335dac77dceef172cbf47a",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "d653554e92e4140d4ff4a3573f8e0ae12237c91eff7e2a28affce01ed4fab09c",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/contacts": {
-    "contentHash": "c6c29dce14152e46cdef76f3cef95366677ecb8506d482afc827fbc076c0126f",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "93043ebba8b7a6b742266841f2e990778bcb4e5ef10153bbac9f6601b6127138",
+    "lastmod": "2026-11-20T18:23:45.215Z"
   },
   "/en/contacts": {
-    "contentHash": "501f2a4d900ebf268b5dcfb1b680b5189c39bc827d5c098f229829c29a80bd69",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "ef5e0e6bbd50fc1c9d3ae7e8eae1221bafbc08769d342a060478b75db1a49ff3",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/blog": {
-    "contentHash": "93ef27747a6220eec3ad2937122e0e7b80797a6e737711dfa327fb70354eba3c",
-    "lastmod": "2026-11-15T19:18:26.778Z"
+    "contentHash": "7ab6e903fff472b1c0c4ec0d4ccb5dd61e81026fdac7b60a19bde2e2ade37e96",
+    "lastmod": "2026-12-20T10:08:25.683Z"
   },
   "/en/blog": {
-    "contentHash": "46c2b208bbbd2642d29980e72fcb6b1bdbab9150f9fc2801baf037c1cab05530",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "c73fa29a727fb62a1bb2cdaf2a37dddac7b8029ec5656d46bf3d3f65c6497c61",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/cases/axiom-technical-audit": {
-    "contentHash": "800b6387d381ebe34c636d010e530316daa114f972a3256323a20af7a817bbf7",
-    "lastmod": "2026-11-15T16:27:13.754Z"
+    "contentHash": "e987db700bea9659719f5f3adba0ec251857fde23c572b071fea6757813df77a",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/cases/axiom-technical-audit": {
-    "contentHash": "e72c6937cdc69dd821c944baa2aa80ce1bb245ae8011d88cf695859fc02d7e7f",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "6cb6dea97ec4f4cff0a1cdfdeef5e9c5cf3eb90cc5b6ebd82a901fea0d1c348b",
+    "lastmod": "2026-12-12T09:55:46.528Z"
   },
   "/services/geo-audit": {
-    "contentHash": "e559eb8ba6d4ce926c470e06b305027a9d14caec9723d4eb7e5b2f02773e1a0d",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "d3fdf8bf8555314347597ae32a4b8e4dd6eef0a037b40db18cf93d56031d9b99",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/services/geo-audit": {
-    "contentHash": "5d68a0b495afe59d1f64dc73d8a7fe9aca1da955a215f1aac74cc6a974c68db4",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "ec74d53b73870c2830b2f9c1bb165730adb43964f50393cee7310342c287c153",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/services/geo-promotion": {
-    "contentHash": "8576bfda9264894ec29f14c18525d9813ab120f6b66fd1f1bcb3cbeef2648277",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "3d43c7f9a7cf45a8023160f887f7bb05f41f93ec583a7f13834041c317322444",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/services/geo-promotion": {
-    "contentHash": "6ba9465d100b678c457342a2b02e572cc5ba8ae390338955978e6168a5c08d53",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "cdebbe1d86c1bc78bbdf7c5c54d7ad0e1b3ecf1c3ba570006e1f071536be8d82",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/services/aeo": {
-    "contentHash": "c30e7b00ee8848bdc9258b7700c47b773472d499c055037a5e51b0decea06859",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "3a485af9782ca0ca6d4e19cc708975d6c7baded3452adc0127be46a32a6aaaf2",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/services/aeo": {
-    "contentHash": "83e27dfa7e5a84aff9c4957b95498b86ed49d421f87ce798a3ab5f53b3f0342f",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "6e7efc27c5601cf50fd1dc31be04736c777f3a4ed43692a6e4d9b24c8485d455",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/services/ai-visibility-monitoring": {
-    "contentHash": "939c67fe00b0c3db1301dcb0f442334118011be916425cca1f84a952f360b875",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "8225a8b6a879e2e7619dd7c3b26b12d41de676ca47d5c6f4021562e5f3bea7e8",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/en/services/ai-visibility-monitoring": {
-    "contentHash": "8e0e4f1d09fead169451ec29905cdeeb33f956f40d1e6b1e22aaa03173b50d2f",
-    "lastmod": "2026-11-15T16:17:40.649Z"
+    "contentHash": "88128839df1de8f63bf0c7d182e4ce104f1be4d262ea4966ecd52f8a8c5052f0",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/blog/ai-search-technical-checklist": {
-    "contentHash": "4e939c2cca6c448587671acae47c58e72d6909a397d3bc35f04a71f62c293120",
-    "lastmod": "2026-11-15T19:18:26.778Z"
+    "contentHash": "1f8f6bc2c102e2871b32aa5239f267562f0db286ddb995dbf427b3d1df4a4052",
+    "lastmod": "2026-12-20T12:36:26.546Z"
   },
   "/blog/measure-ai-citations": {
-    "contentHash": "0067c3b6185bacdc4a22064efc937868cddf698aee94e0b766ed3b66067b6df4",
-    "lastmod": "2026-11-15T19:18:26.778Z"
+    "contentHash": "5811da3352488d48c8d16c236c4fa3501273d479965a9dfebf1a94de18562dcc",
+    "lastmod": "2026-12-20T12:36:26.546Z"
   },
   "/research/ai-visibility-pilot": {
-    "contentHash": "145b60d681478fc15184c6b79cedf4751bc0d8e8199818d9036d1720a25b96ad",
-    "lastmod": "2026-11-15T14:22:04.890Z"
+    "contentHash": "e2e76fabf5ac0eba2c5b9bef726a48741a9bdd1c4a596dc4d9738d0666955401",
+    "lastmod": "2026-12-20T09:44:28.170Z"
+  },
+  "/research": {
+    "contentHash": "6a0edabf13e82645b71d7133939b9668d82b58935d4bb2d24552be7fd43fe352",
+    "lastmod": "2026-12-20T17:18:50.463Z"
   },
   "/privacy": {
-    "contentHash": "0af00036c9b4d51070c199d355aa6cbc07235ac3f0f2282c24ead53b10b29716",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "dc91eb861fbc124018fc7e8e4e6c5395fbe7dc33572998e482c81cc39111d258",
+    "lastmod": "2026-11-17T08:59:15.683Z"
   },
   "/consent": {
-    "contentHash": "b4f13b196d099c72d2bb6f70767376099d96ff12bb6579c45ae0bd2664600443",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "contentHash": "91e399a65a868894f0c601c8bee59243d18d8d854391ab87a6714e23d42d2076",
+    "lastmod": "2026-11-17T08:59:15.683Z"
   },
   "/terms": {
     "contentHash": "bb2c4227fa9d3e41041f23dc98f2693a769f78deb1c2adf5d892a46926bf4d0c",
-    "lastmod": "2026-11-17T06:29:57.558Z"
+    "lastmod": "2026-11-17T06:36:45.606Z"
+  },
+  "/demo": {
+    "contentHash": "63bcfcd2d41b2b27869a081a04c0b567be98cc0e4dfbb04b7ba0840e5deb76ae",
+    "lastmod": "2026-12-12T09:55:46.528Z"
+  },
+  "/report": {
+    "contentHash": "807aeb88373301291ca120b008aa1fa1dff8cf3738ed27617bf6df9e088f6584",
+    "lastmod": "2026-12-12T09:57:05.689Z"
+  },
+  "/admin": {
+    "contentHash": "3531126f3c4e9a62e69c46babdeaec73d444d24f0a1fee17445a8108ba025ee5",
+    "lastmod": "2026-12-12T09:56:16.508Z"
+  },
+  "/express": {
+    "contentHash": "08132aa84e499238b7fd29cd4a592492b87f6af14d2e10d80d6e6baa5a793c71",
+    "lastmod": "2026-11-18T14:30:57.294Z"
   }
 }

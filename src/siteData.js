@@ -1,3 +1,4 @@
+import { offers } from './observatoryData.js'
 import { articles } from './content/articles.js'
 import { serviceCatalog, servicePath, serviceContentSources } from './content/serviceCatalog.js'
 
@@ -10,7 +11,7 @@ const routes = [
   ['/services', 'Услуги', 'Услуги GEO-продвижения и AEO — Axiom AI (axiom-ai.su)', 'GEO-аудит, согласованное описание компании, контент для ответов и мониторинг AI-видимости: состав работ и примеры передаваемых материалов.', 'Services', 'GEO and AEO services — Axiom AI (axiom-ai.su)', 'Technical accessibility, entity consistency, answer-focused content and AI visibility monitoring.', 'src/Services.jsx'],
   ['/methodology', 'Методология', 'Методология GEO/AEO — Axiom AI (axiom-ai.su)', 'Диагностика, внедрение и повторяемое измерение упоминаний, цитирований и точности фактов.', 'Methodology', 'GEO and AEO methodology — Axiom AI (axiom-ai.su)', 'A repeatable audit, implementation and measurement process with explicit limitations.', 'src/Methodology.jsx'],
   ['/cases', 'Кейсы', 'Проверяемые кейсы GEO — Axiom AI (axiom-ai.su)', 'Внутренний технический кейс axiom-ai.su с исходными HTTP-проверками и ограничениями выводов.', 'Case studies', 'Evidence-based GEO case studies — Axiom AI (axiom-ai.su)', 'An internal technical audit of axiom-ai.su with downloadable observations and clear limitations.', 'src/Cases.jsx'],
-  ['/pricing', 'Цены', 'Цены на GEO и AEO в рублях — Axiom AI (axiom-ai.su)', 'FREE — 0 ₽, PRO — 43 000–87 000 ₽ за проект, BUSINESS — 140 000–160 000 ₽ в месяц. Состав и условия услуг.', 'Pricing', 'GEO and AEO pricing in RUB — Axiom AI (axiom-ai.su)', 'FREE: RUB 0. PRO: RUB 43,000–87,000 per project. BUSINESS: RUB 140,000–160,000 per month.', 'src/Pricing.jsx'],
+  ['/pricing', 'Цены', 'Цены на GEO и AEO в рублях — Axiom AI (axiom-ai.su)', 'Express — 0 ₽, Strategy — 80 000 ₽ за проект, Growth — 160 000 ₽ в месяц. Состав и условия услуг.', 'Pricing', 'GEO and AEO pricing in RUB — Axiom AI (axiom-ai.su)', 'Express: RUB 0. Strategy: RUB 80,000 per project. Growth: RUB 160,000 per month.', 'src/Pricing.jsx'],
   ['/faq', 'Вопросы и ответы', 'Вопросы о GEO и AEO — Axiom AI (axiom-ai.su)', 'Ответы о краулерах, llms.txt, Schema.org, индексации и измерении видимости в ответах ИИ.', 'FAQ', 'GEO and AEO FAQ — Axiom AI (axiom-ai.su)', 'Answers about search crawlers, llms.txt, structured data and AI visibility measurement.', 'src/FAQ.jsx'],
   ['/glossary', 'Глоссарий', 'Глоссарий GEO и AEO — Axiom AI (axiom-ai.su)', 'Определения GEO, AEO, LLM, RAG, JSON-LD, Mention Rate, Citation Rate и Share of Voice.', 'Glossary', 'GEO and AEO glossary — Axiom AI (axiom-ai.su)', 'Definitions of GEO, AEO, LLM, RAG, JSON-LD, Mention Rate, Citation Rate and Share of Voice.', 'src/Glossary.jsx'],
   ['/about', 'О компании', 'О GEO-агентстве Axiom AI (axiom-ai.su)', 'Специализация, принципы работы и проверяемые материалы GEO-агентства Axiom AI (axiom-ai.su).', 'About', 'About the GEO agency Axiom AI (axiom-ai.su)', 'Our services, evidence standards, publishing principles and official contact details.', 'src/Company.jsx'],
@@ -33,7 +34,8 @@ for (const page of pages) {
 
 for (const article of articles) pages.push({ path: `/blog/${article.slug}`, label: article.title, title: article.seoTitle || `${article.title} — Axiom AI`, description: article.description, lang: 'ru', sources: ['src/content/articles.js', 'src/Blog.jsx'] })
 
-pages.push({ path: '/research/ai-visibility-pilot', label: 'Исследование AI-видимости', title: 'Исследование AI-видимости: первичный срез — Axiom AI', description: 'Протокол и первичные ответы ChatGPT Search: фиксированные вопросы, повторы, полные тексты и источники. Ограничения доступа к Яндексу с Алисой и Perplexity.', lang: 'ru', sources: ['src/VisibilityStudy.jsx', 'src/content/geo-ai-pilot-v1.json', 'src/content/visibility-results.json'] })
+pages.push({ path: '/research/ai-visibility-pilot', label: 'Исследование AI-видимости', title: 'Исследование AI-видимости: первичный срез — Axiom AI', description: 'Протокол и первичный срез ChatGPT Search: фиксированные вопросы, повторы, обезличенные пересказы и источники. Ограничения доступа к Яндексу с Алисой и Perplexity.', lang: 'ru', sources: ['src/VisibilityStudy.jsx', 'src/content/geo-ai-pilot-v1.json', 'src/content/visibility-results.json'] })
+pages.push({ path: '/research', label: 'Исследования', title: 'Исследования GEO и видимости в ИИ — Axiom AI', description: 'Исследования Axiom AI: индексация 40 из 41 URL в Google, проверка технической доступности, протокол AI-видимости и открытые данные.', lang: 'ru', sources: ['src/ResearchHub.jsx', 'src/content/visibility-results.json', 'src/content/technical-followup.json', 'public/research/indexing-observations-2026-12-20.json'] })
 
 for (const [path, label, title, source] of [
   ['/privacy', 'Конфиденциальность', 'Политика обработки персональных данных', 'src/Privacy.jsx'],
@@ -66,8 +68,17 @@ export function breadcrumbItems(page) {
   return [...items, { name: page.label, path: page.path }]
 }
 
-export const plans = [
-  { id: 'free', name: 'FREE — AI-FOOTPRINT EXPRESS', min: 0, max: 0, ru: 'Разовый отчёт', en: 'One-time report' },
-  { id: 'pro', name: 'PRO — GEO/AEO', min: 43000, max: 87000, ru: 'Разовая оплата за проект', en: 'One-time project' },
-  { id: 'business', name: 'BUSINESS — GEO/AEO', min: 140000, max: 160000, ru: 'В месяц / контракт от 6 мес.', en: 'Per month / minimum six-month contract' },
-]
+export const plans = offers.map(p=>({
+ id:p.id,name:p.name,
+ min:p.min,max:p.max,ru:p.period,en:p.id==='free'?'One-time report':p.id==='pro'?'One-time project':'Per month / minimum six-month contract'
+}))
+
+pages.push(...[{path:'/demo',label:'Демонстрация',title:'Интерактивный пример AI-видимости — Axiom AI',description:'Образец отчёта с иллюстративными данными. Ответы, источники и план действий.'},{path:'/report',label:'Реальные отчёты',title:'Реальные GEO-отчёты и интерактивные примеры — Axiom AI',description:'Отчёты Axiom AI: AI-ответы с источниками и технический аудит до и после. Сравните результаты, скачайте PDF и подготовьте вопросы для аудита.'}].map(p=>({...p,lang:'ru',sources:['src/Observatory.jsx']})))
+
+pages.push({path:'/admin',label:'Рабочее пространство',title:'Рабочее пространство — Axiom AI',description:'Управление заявками, публикациями и наблюдениями.',lang:'ru',private:true,sources:['src/Admin.jsx']})
+
+for (const page of pages) { if (page.path === '/' || page.path === '/report') page.sources.push('src/ReportWidgets.jsx','src/reportAnalytics.js',...(page.path === '/' ? ['src/content/report-summary.json'] : ['src/Reports.jsx','src/content/report-evidence.json'])); }
+
+for (const page of pages) { if (page.path === '/' || page.path === '/report') page.sources.push('src/InteractiveMotion.jsx','src/interactionLogic.js'); }
+
+pages.push({path:"/express",label:"Express",title:"Бесплатный персональный отчёт Express — Axiom AI",description:"Бесплатная диагностика сайта Express. Отчёт по 25 техническим проверкам и три приоритетных действия. Итоговое письмо после проверки аналитиком.",lang:"ru",sources:["src/Express.jsx","src/expressLogic.js"]});

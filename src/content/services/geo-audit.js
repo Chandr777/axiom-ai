@@ -2,10 +2,10 @@ export default {
   slug: 'geo-audit', related: ['geo-promotion', 'ai-visibility-monitoring'],
   artifact: '/examples/geo-audit-register.csv',
   ru: {
-    label: 'GEO-аудит', title: 'GEO-аудит сайта и AI-видимости — Axiom AI',
-    description: 'GEO-аудит сайта и бренда: доступность для роботов, факты, контент, ответы нейросетей и приоритетный план исправлений. Состав и пример отчёта.',
+    label: 'GEO-аудит', title: 'GEO-аудит сайта: состав, стоимость и отчёт — Axiom AI',
+    description: 'Заказать GEO-аудит сайта: проверка индексации, доступности для ИИ и упоминаний бренда. Состав отчёта, расчёт стоимости и бесплатный Express.',
     h1: 'GEO-аудит сайта и видимости бренда в нейросетях',
-    lead: 'GEO-аудит показывает, какие сведения о компании доступны поисковым и ответным системам, где информация расходится и что исправлять в первую очередь. Результат — исходный срез, реестр проблем с доказательствами и план работ с критериями повторной проверки.',
+    lead: 'GEO-аудит сайта — это диагностика того, как поисковые системы и нейросети получают сведения о компании, её услугах и бренде. Проверяем доступность страниц, индексацию при наличии данных поисковых кабинетов, точность фактов и ответы ИИ. Результат — отчёт с доказательствами, приоритетными исправлениями и критериями повторной проверки.',
     audience: ['Бренд отсутствует в проверяемых ответах или описывается с ошибками.', 'Сайт обновлён, но неизвестно, могут ли системы прочитать важные страницы.', 'Перед внедрением нужно определить объём работ и получить сопоставимую точку отсчёта.'],
     scope: [
       ['Доступность сайта', 'Проверяем ответы сервера, редиректы, robots.txt, sitemap, canonical, robots meta и наличие текста в HTML. Доступность при смене User-Agent и настоящий обход подтверждённым роботом фиксируются как разные наблюдения.'],
@@ -16,9 +16,11 @@ export default {
     outputs: ['Реестр: URL → наблюдение → подтверждение → приоритет → рекомендуемая правка → способ повторной проверки.', 'Паспорт выявленных расхождений в описании компании и услуг.', 'Исходные ответы и источники по доступной выборке, список ограничений и дорожная карта.'],
     process: [['Бриф', 'Согласуем сайт, бренд, рынок, задачи, вопросы, конкурентов и доступные системы. Доступ к закрытым кабинетам предоставляется через штатные права доступа, без передачи паролей в заявке.'], ['Проверка', 'Собираем технические наблюдения и ответы, проверяем домены источников и связываем каждый вывод с доказательством.'], ['Разбор', 'Передаём отчёт, разделяем диагностику и внедрение, согласуем приоритеты и повторный замер.']],
     timing: 'Объём и срок полного аудита согласуются после брифа: они зависят от числа страниц, вопросов, платформ и доступа к данным. Бесплатный экспресс-отчёт — отдельный ограниченный формат, а не полный аудит.',
-    pricing: 'Отдельная цена полного GEO-аудита определяется по объёму. На сайте опубликованы пакеты: FREE — 0 ₽ за экспресс-отчёт, PRO — 43 000–87 000 ₽ за проект, BUSINESS — 140 000–160 000 ₽ в месяц. Эти цены относятся к пакетам и не являются фиксированной ценой любого аудита.',
+    pricing: 'Отдельная цена полного GEO-аудита определяется по объёму. На сайте опубликованы пакеты: Express — 0 ₽ за экспресс-отчёт, Strategy — 80 000 ₽ за проект, Growth — 160 000 ₽ в месяц. Эти цены относятся к пакетам и не являются фиксированной ценой любого аудита.',
     sample: 'Скачать шаблон реестра GEO-аудита (CSV)',
     faq: [
+      ['Как заказать GEO-аудит сайта?', 'Укажите адрес сайта, рынок и приоритетные услуги. Начать можно с бесплатного Express: он проверяет публичный сайт по 25 техническим критериям. Для полного аудита согласуем выборку вопросов, системы, доступ к данным, сроки и стоимость.'],
+      ['Сколько стоит GEO-аудит сайта?', 'Express стоит 0 ₽ и не заменяет полный аудит. Стоимость полного GEO-аудита рассчитывается индивидуально по числу страниц, вопросов и согласованным работам. Strategy (80 000 ₽ за проект) и Growth (160 000 ₽ в месяц) — отдельные комплексные пакеты, а не фиксированная цена аудита.'],
       ['Чем GEO-аудит отличается от SEO-аудита?', 'Технические проверки пересекаются. Дополнительно GEO-аудит рассматривает описание бренда в ответах, неоднозначность названия, цитируемые источники и фактические ошибки на заранее определённой выборке.'],
       ['Входит ли исправление всех найденных проблем?', 'Диагностика и внедрение — разные объёмы работ. До начала проекта согласуем, какие изменения выполняет Axiom AI, какие — ваша команда и как проверяется результат.'],
       ['Нужно ли предоставлять доступ к поисковым кабинетам?', 'Для подтверждения индексирования и выбранного canonical нужен доступ к соответствующим данным. Без него можно проверить публичный сайт, но нельзя объявлять точное число страниц в индексе по одному поисковому запросу.'],
@@ -33,7 +35,7 @@ export default {
     outputs: ['An issue register: URL, observation, evidence, priority, proposed fix and repeat-check method.', 'A fact discrepancy list covering company and service descriptions.', 'Captured answers and sources, access limitations and a prioritized implementation roadmap.'],
     process: [['Brief', 'Agree on the website, brand, market, goals, query set, competitors and accessible systems. Use normal access delegation for private consoles; do not include passwords in an enquiry.'], ['Checks', 'Collect technical observations and answers, verify source domains and attach evidence to conclusions.'], ['Review', 'Hand over findings, distinguish diagnosis from implementation and agree on next steps and remeasurement.']],
     timing: 'Full-audit scope and timing depend on pages, queries, platforms and data access and are agreed after the brief. The free express report is a separate limited format.',
-    pricing: 'A full audit is scoped individually. Published package prices are FREE: RUB 0 for an express report; PRO: RUB 43,000–87,000 per project; BUSINESS: RUB 140,000–160,000 per month. These are package prices, not a fixed standalone audit fee.', sample: 'Download the audit register template (CSV)',
+    pricing: 'A full audit is scoped individually. Published package prices are Express: RUB 0 for an express report; Strategy: RUB 80,000 per project; Growth: RUB 160,000 per month. These are package prices, not a fixed standalone audit fee.', sample: 'Download the audit register template (CSV)',
     faq: [['How does it differ from an SEO audit?', 'Technical checks overlap. The GEO scope also examines brand descriptions in answers, name ambiguity, cited sources and factual errors in a predefined sample.'], ['Are all fixes included?', 'Diagnosis and implementation have different scopes. We agree on ownership, changes and acceptance checks before the project.'], ['Do you need search console access?', 'Authenticated data is needed to confirm index status and selected canonicals. Public checks alone cannot establish exact index coverage.'], ['Does the audit guarantee AI citations?', 'No. It provides a baseline and an action plan. Crawling, indexing, mentions, links and recommendations are separate observations.']],
   },
 }

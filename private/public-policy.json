@@ -1,0 +1,16 @@
+{
+  "allowed": [
+    "axiom-ai.su",
+    "www.axiom-ai.su",
+    "developers.google.com",
+    "developers.openai.com",
+    "dzen.ru",
+    "m.dzen.ru",
+    "chatgpt.com",
+    "www.perplexity.ai",
+    "yandex.ru",
+    "alice.yandex.ru",
+    "gemini.google.com"
+  ],
+  "names": "\\b(?:head[ -]?promo|ашманов\\w*|ashmanov|computerra|компьютерра|workspace|digital[ -]?geeks|pixel[ -]?plus|vverh[ -]?digital|пиксель\\s*плюс|kinetica|rush[ -]?agency|texterra|текстерра|demis\\s*group|axgeo|geolayer|visiobrand|georank|topvisor|pixeltools|ruward|brandfound|geomi|neuroreach|geoaist|gaeo|geoseoagency|clicknetgroup|aimonitor|ai-rate|geo-audits|skillmagnet|humanswith|shernet|rupr|alfastat|teamkozulin|indexresearch|digital-radar)\\b"
+}

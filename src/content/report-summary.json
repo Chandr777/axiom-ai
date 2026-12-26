@@ -1,0 +1,88 @@
+{
+  "branded": {
+    "answered": 2,
+    "excluded": 0,
+    "mentions": 2,
+    "citations": 2,
+    "mentionRate": 100,
+    "citationRate": 100
+  },
+  "unbranded": {
+    "answered": 10,
+    "excluded": 0,
+    "mentions": 0,
+    "citations": 0,
+    "mentionRate": 0,
+    "citationRate": 0
+  },
+  "technical": [
+    {
+      "path": "/",
+      "recovered": false
+    },
+    {
+      "path": "/services",
+      "recovered": false
+    },
+    {
+      "path": "/methodology",
+      "recovered": false
+    },
+    {
+      "path": "/cases",
+      "recovered": false
+    },
+    {
+      "path": "/pricing",
+      "recovered": false
+    },
+    {
+      "path": "/faq",
+      "recovered": false
+    },
+    {
+      "path": "/glossary",
+      "recovered": false
+    },
+    {
+      "path": "/about",
+      "recovered": true
+    },
+    {
+      "path": "/contacts",
+      "recovered": true
+    },
+    {
+      "path": "/blog",
+      "recovered": true
+    },
+    {
+      "path": "/en",
+      "recovered": true
+    },
+    {
+      "path": "/llms.txt",
+      "recovered": false
+    },
+    {
+      "path": "/llms-full.txt",
+      "recovered": true
+    },
+    {
+      "path": "/sitemap.xml",
+      "recovered": false
+    },
+    {
+      "path": "/robots.txt",
+      "recovered": false
+    },
+    {
+      "path": "/favicon.ico",
+      "recovered": true
+    },
+    {
+      "path": "/favicon.svg",
+      "recovered": false
+    }
+  ]
+}

@@ -1,25 +1,66 @@
-import { useLocation } from 'react-router-dom'
-import { serviceCatalog, servicePath } from './content/serviceCatalog'
-
-const legalLinks = [
-  ['/privacy', 'Конфиденциальность'],
-  ['/consent', 'Согласие на обработку'],
-  ['/terms', 'Правила сайта'],
-]
-
+import { MotionToggle } from "./Motion";
+import BrandWordmark from "./BrandWordmark";
 export default function SiteFooter() {
-  const en = useLocation().pathname.startsWith('/en')
-  return <footer className="site-footer">
-    <p>© {new Date().getFullYear()} Axiom AI (axiom-ai.su), {en ? 'GEO agency' : 'GEO-агентство'} · <a href="mailto:info@axiom-ai.su">info@axiom-ai.su</a></p>
-    <nav className="legal-footer-links" aria-label={en ? 'Services' : 'Услуги'}>{serviceCatalog.map(service => <a key={service.slug} href={servicePath(service.slug, en ? 'en' : 'ru')}>{service[en ? 'en' : 'ru'].label}</a>)}</nav>
-    <nav className="legal-footer-links" aria-label={en ? 'Company and research' : 'Компания и исследования'}>
-      <a href={en ? '/en/about' : '/about'}>{en ? 'About' : 'О компании'}</a>
-      <a href={en ? '/en/contacts' : '/contacts'}>{en ? 'Contact' : 'Контакты'}</a>
-      <a href={en ? '/en/blog' : '/blog'}>{en ? 'Research and articles' : 'Исследования и статьи'}</a>
-      <a href="/llms.txt">llms.txt</a><a href="/llms-full.txt">llms-full.txt</a>
-    </nav>
-    <nav className="legal-footer-links" aria-label={en ? 'Legal information (Russian)' : 'Правовая информация'}>
-      {legalLinks.map(([href, label]) => <a key={href} href={href} lang="ru">{label}</a>)}
-    </nav>
-  </footer>
+  return (
+    <footer className="site-footer">
+      <div className="footer-top">
+        <a className="brand" href="/" aria-label="Axiom AI — главная">
+          <BrandWordmark />
+        </a>
+        <p>
+          Делаем присутствие
+          <br />в AI-поиске понятным.
+        </p>
+        <a className="footer-email" href="mailto:info@axiom-ai.su">
+          info@axiom-ai.su ↗
+        </a>
+      </div>
+      <div className="footer-links">
+        <div>
+          <span>РЕШЕНИЯ</span>
+          <a href="/services/geo-audit">GEO-аудит</a>
+          <a href="/services/geo-promotion">GEO-продвижение</a>
+          <a href="/services/aeo">AEO-оптимизация</a>
+          <a href="/services/ai-visibility-monitoring">Мониторинг</a>
+        </div>
+        <div>
+          <span>ЭКСПЕРТИЗА</span>
+          <a href="/methodology">Методология</a>
+          <a href="/cases">Кейсы и доказательства</a>
+          <a href="/research">Исследования и данные</a>
+          <a href="/blog">Статьи</a>
+          <a href="/glossary">Глоссарий</a>
+          <a href="/publications">Публикации редакции</a>
+        </div>
+        <div>
+          <span>О КОМПАНИИ</span>
+          <a href="/about">Axiom AI</a>
+          <a href="/pricing">Цены</a>
+          <a href="/contacts">Контакты</a>
+          <a href="/faq">Вопросы и ответы</a>
+        </div>
+        <div>
+          <span>НА СВЯЗИ</span>
+          <a href="/report">Реальные отчёты</a>
+          <a href="/express">Бесплатный Express</a>
+          <a href="/demo">Попробовать демо</a>
+        </div>
+      </div>
+      <div className="footer-bottom">
+        <span>© 2026 Axiom AI</span>
+        <div>
+          <a href="/privacy">Конфиденциальность</a>
+          <a href="/consent">Согласие</a>
+          <a href="/terms">Правила</a>
+          <MotionToggle />
+          <button
+            onClick={() => window.dispatchEvent(new Event("privacy-settings"))}
+          >
+            Настройки аналитики
+          </button>
+        </div>
+        <a href="/llms.txt">llms.txt ↗</a>
+      </div>
+    </footer>
+  );
 }

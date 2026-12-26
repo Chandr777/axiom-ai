@@ -42,6 +42,6 @@ export default function usePageMeta(title, description, path) {
       canonical.rel = 'canonical'
       document.head.appendChild(canonical)
     }
-    canonical.href = `https://www.axiom-ai.su${path}`
+    canonical.href = `${baseUrl}${path}`
   }, [title, description, path])
 }

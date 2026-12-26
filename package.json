@@ -5,13 +5,22 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/prerender.js",
+    "build": "vite build && node scripts/prerender.js && python3 scripts/check-public.py",
     "lint": "eslint .",
     "preview": "vite preview",
     "indexnow": "node scripts/indexnow.js",
-    "content:dates": "node scripts/content-dates.js"
+    "content:dates": "node scripts/content-dates.js",
+    "build:site": "npm run reports:data && npm run content:dates && npm run build && node scripts/build-worker.mjs && node scripts/generate-express-example.mjs && python3 scripts/check-public.py && node scripts/build-worker.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "reports:data": "node scripts/generate-report-evidence.mjs"
   },
   "dependencies": {
+    "@ai-sdk/google": "^4.0.121",
+    "@ai-sdk/openai-compatible": "^3.0.92",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "ai": "^7.0.173",
+    "findable-audit": "0.13.0",
+    "pdf-lib": "^1.17.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
@@ -19,12 +28,13 @@
     "@eslint/js": "^10.0.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "react-router-dom": "^6.22.3",
     "@vitejs/plugin-react": "^6.1.2",
+    "esbuild": "^0.28.2",
     "eslint": "^10.13.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.13.0",
+    "react-router-dom": "^6.22.3",
     "vite": "^8.3.5"
   }
 }

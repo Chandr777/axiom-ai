@@ -9,7 +9,7 @@ export async function contentHash(page) {
 
 export async function generateSitemap(pages, baseUrl) {
   const dates = JSON.parse(await readFile('content-dates.json', 'utf8'))
-  const entries = await Promise.all(pages.map(async page => {
+  const entries = await Promise.all(pages.filter(page=>!page.private).map(async page => {
     const entry = dates[page.path]
     if (!entry || entry.contentHash !== await contentHash(page) || !Number.isFinite(Date.parse(entry.lastmod))) {
       throw new Error(`Content date missing or outdated for ${page.path}. Run npm run content:dates and commit content-dates.json.`)

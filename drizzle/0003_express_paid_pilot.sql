@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS express_paid_pilots (id TEXT PRIMARY KEY, report_id TEXT NOT NULL, website TEXT NOT NULL, budget_micro INTEGER NOT NULL, reserved_micro INTEGER NOT NULL DEFAULT 0, state TEXT NOT NULL DEFAULT 'profile', error TEXT, lease TEXT, lease_until TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL);
+--> statement-breakpoint
+CREATE TABLE IF NOT EXISTS express_paid_calls (pilot_id TEXT NOT NULL, slot TEXT NOT NULL, reserved_micro INTEGER NOT NULL, state TEXT NOT NULL, result TEXT, actual_micro INTEGER, error TEXT, created_at TEXT NOT NULL, updated_at TEXT NOT NULL, PRIMARY KEY(pilot_id,slot));
